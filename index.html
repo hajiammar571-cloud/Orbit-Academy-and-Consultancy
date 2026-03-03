@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit Academy & Consultancy | Study Abroad & Digital Skills</title>
+    <meta name="description"
+        content="Orbit Academy & Consultancy - Your gateway to global education and professional skills. Specializing in study visas for UK, USA, Canada, Australia, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <span class="orbit-icon" style="color: var(--primary)"><i data-lucide="globe"></i></span>
+                <span class="logo-text">Orbit <span>Academy & Consultancy</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li class="dropdown">
+                    <a href="#ielts" class="dropdown-trigger">IELTS <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#ielts">
+                            <strong>Online Classes</strong>
+                            <span>Flexible live sessions from home.</span>
+                        </a>
+                        <a href="#ielts">
+                            <strong>Physical Classes</strong>
+                            <span>Immersive on-campus coaching.</span>
+                        </a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#countries" class="dropdown-trigger">Consultancy <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#countries"><strong>United Kingdom</strong><span>Top universities in UK.</span></a>
+                        <a href="#countries"><strong>Canada & USA</strong><span>North American destinations.</span></a>
+                        <a href="#countries"><strong>Australia</strong><span>Study in the land down under.</span></a>
+                        <a href="#countries"><strong>Europe</strong><span>Germany, Italy, France & more.</span></a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#tech" class="dropdown-trigger">Digital Skills <i data-lucide="chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#tech"><strong>Graphic Designing</strong><span>Master visual branding.</span></a>
+                        <a href="#tech"><strong>Web Development</strong><span>Build modern applications.</span></a>
+                        <a href="#tech"><strong>Freelancing</strong><span>Earn from global platforms.</span></a>
+                        <a href="#tech"><strong>Video Editing</strong><span>Professional video montage.</span></a>
+                        <a href="#tech"><strong>SEO & AI</strong><span>Digital growth & automation.</span></a>
+                    </div>
+                </li>
+                <li><a href="https://wa.me/923306588381?text=Hi!%20Please%20let%20us%20know%20how%20we%20can%20help%20you."
+                        target="_blank" class="btn btn-primary">Join Now</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" title="Toggle Light/Dark/System Mode">
+                    <i data-lucide="sun"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Sidebar -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <div class="mobile-sidebar" id="mobile-sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="orbit-icon" style="color: var(--primary)"><i data-lucide="globe"></i></span>
+                <span class="logo-text">Orbit <span>Academy</span></span>
+            </div>
+            <button class="close-sidebar" id="close-sidebar">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="sidebar-content">
+            <ul class="sidebar-nav">
+                <li><a href="#home">Home</a></li>
+                <li class="sidebar-dropdown">
+                    <div class="sidebar-dropdown-trigger">IELTS <i data-lucide="chevron-down"></i></div>
+                    <div class="sidebar-dropdown-content">
+                        <a href="#ielts">Online Classes</a>
+                        <a href="#ielts">Physical Classes</a>
+                    </div>
+                </li>
+                <li class="sidebar-dropdown">
+                    <div class="sidebar-dropdown-trigger">Consultancy <i data-lucide="chevron-down"></i></div>
+                    <div class="sidebar-dropdown-content">
+                        <a href="#countries">United Kingdom</a>
+                        <a href="#countries">Canada & USA</a>
+                        <a href="#countries">Australia</a>
+                        <a href="#countries">Europe</a>
+                    </div>
+                </li>
+                <li class="sidebar-dropdown">
+                    <div class="sidebar-dropdown-trigger">Digital Skills <i data-lucide="chevron-down"></i></div>
+                    <div class="sidebar-dropdown-content">
+                        <a href="#tech">Graphic Designing</a>
+                        <a href="#tech">Web Development</a>
+                        <a href="#tech">Freelancing</a>
+                        <a href="#tech">Video Editing</a>
+                        <a href="#tech">SEO & AI</a>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="sidebar-details">
+                <h4>About Orbit</h4>
+                <p style="font-size: 0.9rem; color: var(--text-dim); margin-bottom: 2rem; line-height: 1.5;">
+                    Orbit Academy & Consultancy is your premier gateway to global education and professional digital
+                    skills. We empower students to achieve their dreams of studying abroad and mastering modern
+                    technology.
+                </p>
+
+                <h4>Contact Details</h4>
+                <div class="detail-item">
+                    <i data-lucide="phone"></i>
+                    <span>0330 6588 381</span>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="mail"></i>
+                    <span>orbitconsultancy.pk@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="map-pin"></i>
+                    <span>Water Tanki Road Sahib e lolak Chowk Pirmahal</span>
+                </div>
+                <div class="detail-item">
+                    <i data-lucide="clock"></i>
+                    <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+                </div>
+
+                <h4>Follow Us</h4>
+                <div class="sidebar-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/923306588381" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="https://wa.me/923306588381" class="btn btn-primary"
+                    style="width: 100%; text-align: center;">Book Consultation</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero reveal">
+            <div class="container hero-content centered">
+                <div class="hero-text text-center">
+                    <h1>Navigate Your Future With <span class="gradient-text">Orbit Academy & Consultancy</span></h1>
+                    <p>Expert guidance for study visas. Dedicated consultancy for UK, AUS, CA, USA, and GER across the
+                        globe.</p>
+                    <div class="hero-btns justify-center">
+                        <a href="https://wa.me/923306588381?text=Hi!%20I'd%20like%20to%20book%20a%20Free%20Consultation%20with%20Orbit%20Academy%20%26%20Consultancy."
+                            target="_blank" class="btn btn-primary">Free Consultation</a>
+                        <a href="#ielts" class="btn btn-secondary">IELTS Classes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IELTS Specialized Section -->
+        <section id="ielts" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>IELTS Academy</h2>
+                    <p>Expert coaching to achieve your desired band score.</p>
+                </div>
+                <div class="ielts-grid">
+                    <div class="ielts-type-card">
+                        <div class="icon-box"><i data-lucide="monitor"></i></div>
+                        <h3>Online Classes</h3>
+                        <p>Flexible learning from the comfort of your home with our expert tutors via live sessions.</p>
+                        <ul class="ielts-features">
+                            <li><i data-lucide="check-circle"></i> Live Interactive Sessions</li>
+                            <li><i data-lucide="check-circle"></i> Digital Resource Access</li>
+                            <li><i data-lucide="check-circle"></i> Flexible Timings</li>
+                        </ul>
+                        <details class="course-modules">
+                            <summary>Course Modules <i data-lucide="chevron-down"></i></summary>
+                            <ul>
+                                <li><strong>Listening:</strong> Practice with real-world scenarios.</li>
+                                <li><strong>Reading:</strong> Strategies for all question types.</li>
+                                <li><strong>Writing:</strong> Template-based Task 1 & 2 prep.</li>
+                                <li><strong>Speaking:</strong> Live 1-on-1 mock interviews.</li>
+                            </ul>
+                        </details>
+                        <div style="margin-top: 2rem;">
+                            <a href="https://wa.me/923306588381?text=Hi!%20Please%20let%20us%20know%20how%20we%20can%20help%20you."
+                                target="_blank" class="btn btn-primary">Book Your Seat</a>
+                        </div>
+                    </div>
+                    <div class="ielts-type-card">
+                        <div class="icon-box"><i data-lucide="building"></i></div>
+                        <h3>Physical Classes</h3>
+                        <p>Join our state-of-the-art campus for immersive face-to-face learning and practice.</p>
+                        <ul class="ielts-features">
+                            <li><i data-lucide="check-circle"></i> In-Person Mentorship</li>
+                            <li><i data-lucide="check-circle"></i> Real-time Mock Tests</li>
+                            <li><i data-lucide="check-circle"></i> Modern Classroom Environment</li>
+                        </ul>
+                        <details class="course-modules">
+                            <summary>Course Modules <i data-lucide="chevron-down"></i></summary>
+                            <ul>
+                                <li><strong>Listening:</strong> Immersive audio practice sessions.</li>
+                                <li><strong>Reading:</strong> Intensive classroom exercises.</li>
+                                <li><strong>Writing:</strong> Personalized feedback & marking.</li>
+                                <li><strong>Speaking:</strong> Group discussions & mock tests.</li>
+                            </ul>
+                        </details>
+                        <div style="margin-top: 2rem;">
+                            <a href="https://wa.me/923306588381?text=Hi!%20Please%20let%20us%20know%20how%20we%20can%20help%20you."
+                                target="_blank" class="btn btn-primary">Book Your Seat</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Testimonials Slider -->
+        <section class="slider-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Success Stories</h2>
+                    <p>Excellent results in IELTS Academic, General Training & Life Skills (A1 Level).</p>
+                </div>
+            </div>
+            <div class="slider-container">
+                <div class="slides">
+                    <div class="slide active">
+                        <img src="images/testimonial-1.png" alt="Testimonial 1">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-2.png" alt="Testimonial 2">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-3.png" alt="Testimonial 3">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-4.png" alt="Testimonial 4">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-5.png" alt="Testimonial 5">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-6.png" alt="Testimonial 6">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-7.png" alt="Testimonial 7">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-8.png" alt="Testimonial 8">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-9.png" alt="Testimonial 9">
+                    </div>
+                    <div class="slide">
+                        <img src="images/testimonial-10.png" alt="Testimonial 10">
+                    </div>
+                </div>
+                <!-- Navigation Dots -->
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countries Section -->
+        <section id="countries" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Global Study Destinations</h2>
+                    <p>We offer study visa of:</p>
+                </div>
+                <div class="countries-grid" id="countries-list">
+                    <!-- Javascript will populate this -->
+                </div>
+                <div style="text-align: center; margin-top: 4rem;">
+                    <a href="https://wa.me/923306588381?text=Hi!%20I'd%20like%20to%20book%20a%20Free%20Consultation%20with%20Orbit%20Academy%20%26%20Consultancy."
+                        target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp" style="margin-right: 0.5rem;"></i> Book Free Consultation
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visa Success Slider Section -->
+        <section class="slider-section reveal" id="new-slider-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Visa Success Stories</h2>
+                    <p>Recent successful visa grants for our students.</p>
+                </div>
+            </div>
+            <div class="slider-container">
+                <div class="slides">
+                    <div class="slide active">
+                        <img src="images/visa-1.png" alt="Abdul Rehman - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-2.png" alt="Ahsan Habib - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-3.png" alt="Abdul Hanan - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-4.png" alt="Ali Zain - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-6.png" alt="Haider Ali Naeem - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-7.png" alt="Fariha Qasim - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-8.png" alt="Iqra Razzaq - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-9.png" alt="M Asad Zaeem - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-10.png" alt="M Haris Rasool - UK Study Visa">
+                    </div>
+                    <div class="slide">
+                        <img src="images/visa-11.png" alt="Hanan Awais - UK Study Visa">
+                    </div>
+                </div>
+                <!-- Navigation Dots -->
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- English & IELTS Section -->
+        <section id="courses" class="section bg-alt reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Language Excellence</h2>
+                    <p>Master the English language with our specialized curriculum.</p>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <img class="card-img" src="images/ielts-academy.jpg" alt="IELTS Training">
+                        <div class="card-content">
+                            <div class="icon-box"><i data-lucide="graduation-cap"></i></div>
+                            <h3>IELTS Academy</h3>
+                            <p class="card-tagline">Achieve your targeted 7.0+ Band.</p>
+                            <ul>
+                                <li>IELTS Academic & General</li>
+                                <li>UKVI & Life Skills Specialist</li>
+                                <li>Daily Mock Tests & Evaluation</li>
+                            </ul>
+                            <a href="https://wa.me/923306588381?text=Hi!%20I'm%20interested%20in%20the%20IELTS%20Academy%20Classes."
+                                target="_blank" class="btn btn-primary card-btn">Enroll Now</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <img class="card-img" src="images/spoken-english.jpg" alt="Spoken English">
+                        <div class="card-content">
+                            <div class="icon-box"><i data-lucide="mic"></i></div>
+                            <h3>Spoken English</h3>
+                            <p class="card-tagline">Speak English with confidence.</p>
+                            <ul>
+                                <li>Fluency & Accent Training</li>
+                                <li>Daily Group Discussions</li>
+                                <li>Personality Development</li>
+                            </ul>
+                            <a href="https://wa.me/923306588381?text=Hi!%20I'm%20interested%20in%20the%20Spoken%20English%20Course."
+                                target="_blank" class="btn btn-secondary card-btn">Join Class</a>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <img class="card-img" src="images/interview-prep.jpg" alt="Interview Prep">
+                        <div class="card-content">
+                            <div class="icon-box"><i data-lucide="users"></i></div>
+                            <h3>Interview Prep</h3>
+                            <p class="card-tagline">Master your embassy interview.</p>
+                            <ul>
+                                <li>Embassy & University Mock Interviews</li>
+                                <li>Visa Documentation Guidance</li>
+                                <li>Confidence & Body Language</li>
+                            </ul>
+                            <a href="https://wa.me/923306588381?text=Hi!%20I%20need%20preparation%20for%20my%20Embassy/University%20Interview."
+                                target="_blank" class="btn btn-secondary card-btn">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Academy Section -->
+        <section id="tech" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Digital Skills</h2>
+                    <p>Acquire high-demand skills for the modern economy.</p>
+                </div>
+                <div class="tech-grid" id="tech-list">
+                    <!-- Javascript will populate this -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-alt reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contact Us</h2>
+                    <p>Get in touch with our experts for a personalized consultancy session.</p>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Orbit Office</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <p><strong>Address:</strong> Water Tanki Road Sahib e lolak Chowk Pirmahal</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i data-lucide="phone"></i></div>
+                            <div>
+                                <p><strong>Phone:</strong> 0330 6588 381</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <p><strong>Email:</strong> www.orbitconsultancy.pk@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="whatsapp-buttons">
+                            <a href="https://wa.me/923306588381?text=Hi!%20Please%20let%20us%20know%20how%20we%20can%20help%20you."
+                                target="_blank" class="btn btn-primary whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Section -->
+        <section class="partners-section reveal">
+            <div class="container">
+                <div class="partners-row">
+                    <div class="partners-label">by:...</div>
+                    <div class="partners-logos">
+                        <img src="images/british-council.png" alt="British Council">
+                        <img src="images/city-guilds.jpg" alt="City & Guilds">
+                        <img src="images/ielts.png" alt="IELTS">
+                        <img src="images/idp.png" alt="IDP Education">
+                        <img src="images/aeo.png" alt="AEO Pakistan">
+                        <img src="images/cambridge.png" alt="University of Cambridge">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Orbit Academy & Consultancy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923306588381?text=Hi!%20Please%20let%20us%20know%20how%20we%20can%20help%20you."
+        class="floating-whatsapp" target="_blank" id="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
